@@ -516,11 +516,11 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <script>
 /* ============ config ============ */
 const STORE_NAME = "Man Studio Store";
-const STORE_VERSION = "1.6";
+const STORE_VERSION = "1.6.1";
 const TERMS_VERSION = "2026-12-08";
 // GitHub Pages lets browsers keep the page for 10 minutes. version.txt is read past the cache,
 // and if a newer build is online the page reloads itself once with a fresh URL.
-const BUILD = "2026-12-09.1";
+const BUILD = "2026-12-09.2";
 (async()=>{try{
   const v=(await (await fetch("version.txt?t="+Date.now(),{cache:"no-store"})).text()).trim();
   if(v&&v!==BUILD&&new URLSearchParams(location.search).get("v")!==v){
